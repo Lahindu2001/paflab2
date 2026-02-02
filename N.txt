@@ -1,0 +1,4 @@
+cd : - open new file
+ls :-  return file
+git clone :-  copy the clone agit repo
+git status :- now status in the git folder when the the add 
