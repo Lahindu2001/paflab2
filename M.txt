@@ -1,0 +1,8 @@
+cd : - open new file
+ls :-  return file
+git clone :-  copy the clone agit repo
+git status :- now status in the git folder when the the add 
+git add <file name> :- add the file
+git commit -m "commit message" :- add the commit massage
+git push -u origin main :-  puss to the git hub that past commit changes
+
